@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mending_exploration",
+  "version": "1.0.0",
+  "name": "Mending Exploration",
+  "description": "Moves Mending from villager trading into structure exploration.",
+  "authors": ["Miguel Arroyo Jr."],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.miguelarroyomods.mendingexploration.MendingExploration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": ">=0.155.2"
+  }
+}
